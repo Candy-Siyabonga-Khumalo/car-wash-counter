@@ -1,0 +1,68 @@
+body {
+    background-image: url("background.jpg");
+    background-size: cover;
+    height: 100vh;
+    font-family: 'Segoe UI', 'Helvetica Neue', -apple-system, BlinkMacSystemFont, Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', sans-serif;
+    font-weight: bold;
+    text-align: center;
+}
+
+.container{
+    background: linear-gradient(#222, #f8f1e7);
+    margin: auto;
+    max-width: 80%;
+    border: 3px solid #222222;
+    border-radius: 12px;
+}
+
+.heading{
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-size: 50px;
+    color: #ffffff;
+    text-shadow: 0px 0px 5px #222222;
+}
+h1 {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    color: white;
+    text-shadow: 0px 0px 5px #222222;
+}
+
+h2 {
+    font-size: 50px;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+button {
+    border: none;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    color: white;
+    font-weight: bold;
+    width: 200px;
+    margin-bottom: 5px;
+    border-radius: 5px;
+    
+}
+
+#increment-btn {
+    background: #222222;
+    border: 2px solid #f8f1e7;
+}
+
+#save-btn {
+    background: #00c2ff;
+    border: 2px solid #111;
+}
+
+#count-el{
+    color: #222222;
+    text-shadow: 0px 0px 5px white;
+}
+
+p{
+    color: #111;
+    text-shadow: 0px 0px 5px white;
+}
